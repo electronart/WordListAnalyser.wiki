@@ -9,4 +9,4 @@ The number of words that differ and the Mean Characters Removed are a crude metr
 [[Number of Words and Stems that Differ|Number of Words and Stems that Differ]] and [[Mean Characters Removed|Mean Characters Removed]]. 
 
 
-*The default maximum word length in a dtSearch Index is 32 (it can be increased via the API or a Windows Registry setting in the dtSearch Desktop/Network end-user version).
+*The default maximum word length in a dtSearch Index is 32 (it can be increased via the API or a setting under Options>Preferences>Letter & Words in the dtSearch Desktop/Network end-user version).
