@@ -1,0 +1,264 @@
+
+Table 1 below shows results for 'tight grouping' shown in [[Chris Paice Ref: W8|References]] using a CISI sample file containing 9757 words. 
+ 
+#### Table 1
+<table>
+  <tr>   
+    <th></th>
+    <th>UI</th>
+    <th>OI</th>
+    <th>SW*</th>
+    <th>ERRT</th>
+   </tr>
+  <tr>
+    <td>trunc4</td>
+    <td>0.062</td>
+    <td>0.000814</td>
+    <td>0.013127*</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>trunc5</td>
+    <td>0.176</td>
+    <td>0.000262</td>
+    <td>0.001487</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>trunc6</td>
+    <td>0.337</td>
+    <td>0.000073</td>
+    <td>0.000218</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>trunc7</td>
+    <td>0.527</td>
+    <td>0.000028</td>
+    <td>0.000054</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>trunc8</td>
+    <td>0.700</td>
+    <td>0.000012</td>
+    <td>0.000017</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Lovins</td>
+    <td>0.326</td>
+    <td>0.000063</td>
+    <td>0.000193</td>
+    <td>0.92</td>
+  </tr>
+  <tr>
+    <td>Porter</td>
+    <td>0.374</td>
+    <td>0.000028</td>
+    <td>0.000074</td>
+    <td>0.76</td>
+  </tr>
+  <tr>
+    <td>Paice/Husk</td>
+    <td>0.121</td>
+    <td>0.000118</td>
+    <td>0.000978</td>
+    <td>0.55</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
+*SW = OI/UI Note that the results for SW shown in Ref: W8 differ from those calculated by dividing by hand the OI value by the UI value shown in the table, this is because of rounding errors. For example using the Calculator in Windows 7 gives SW for trunc4  = 0.0131290322580645 (0.013129) compared with 0.013127 shown in the table above. The List Analyser also calculates SW internally to a high precision but presents results of OI rounded to 8 decimal places and UI rounded to 6 decimal places.
+
+The Word List A (sorted.txt) from the Lancs University website [Ref: W12] contains 9722 words. This was input to Stemming tester 1.4 and used also as the File A to the List Analyser. The stemmed file was used as File B input to the List Analyser. The results are shown in Table 2. The dtSearch (default) stemmer is the 27 rule English stemmer supplied with dtSearch Desktop/Network as standard.
+
+#### Table 2
+ <table>
+  <tr>
+    <th></th>
+    <th>UI</th>
+    <th>OI</th>
+    <th>SW</th>
+    <th>ERRT</th>
+  </tr>
+  <tr>
+    <td>trunc4</td>
+    <td>0.068165</td>
+    <td>0.00081146</td>
+    <td>0.011904</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>trunc5</td>
+    <td>0.184311</td>
+    <td>0.00025832</td>
+    <td>0.001402</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>trunc6</td>
+    <td>0.349101</td>
+    <td>0.00007142</td>
+    <td>0.000205</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>trunc7</td>
+    <td>.539128</td>
+    <td>0.00002733</td>
+    <td>0.000051</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>trunc8</td>
+    <td>0.706874</td>
+    <td>0.00001168</td>
+    <td>0.000017</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Porter</td>
+    <td>0.432692</td>
+    <td>0.00002620</td>
+    <td>0.000061</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>dtSearch (default)</td>
+    <td>0.575495</td>
+    <td>0.00000887</td>
+    <td>0.000015</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
+Word List A contains 33 words ending in 's and one ending in 't, it also contain two French words containing an apostrophe - d'etie and d'info, the Lovins stemmer removes 's by default, whereas other stemmers normally leave such normalisation to other parts of the information retrieval system. 
+ 
+The List Analyser will treat  Zipf and Zipf' as two separate words because of the trailing apostrophe. To avoid introduction of errors in the comparisons between stemmers and also because the truncators built in to Stemming Tester 1.4 do not remove the trailing apostrophe; Word List A was cleaned using the Word List Cleaner in Stemming Tester 1.4 with the options to remove a final 's or ' and also to remove the duplicates that would appear as a result of this. 
+ 
+Table 3 shows the results using sortedtest_cleaned_FD.txt (total word 9583) as input to the Stemming Tester, and then applying the same word listed as stemmed/truncated files to the List Analyser.
+ 
+### Table 3
+<table>
+  <tr>
+    <th></th>
+    <th>UI</th>
+    <th>OI</th>
+    <th>SW</th>
+    <th>ERRT</th>
+  </tr>
+  <tr>
+    <td>trunc4</td>
+    <td>0.067904</td>
+    <td>0.00082268</td>
+    <td>0.012115</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>trunc5</td>  
+    <td>0.183361</td>
+    <td>0.00026187</td>
+    <td>0.001428</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>trunc6</td>
+    <td>0.348456</td>
+    <td>0.00007181</td>
+    <td>0.000206</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>trunc7</td>
+    <td>0.537476</td>
+    <td>0.00002732</td>
+    <td>0.000051</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>trunc8</td>
+    <td>0.707138</td>
+    <td>0.00001170</td>
+    <td>0.000017</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Porter</td>
+    <td>0.393825</td>
+    <td>0.00002697</td>
+    <td>0.000068</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>dtSearch (default)</td>
+    <td>0.541547</td>
+    <td>0.00000917</td>
+    <td>0.000017</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+ 
+It can be seen that the standard dtSearch English stemming is a very light stemmer, with very few over-stemming errors compared to the Porter stemmer.
