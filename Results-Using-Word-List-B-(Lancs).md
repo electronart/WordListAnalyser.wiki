@@ -3,8 +3,8 @@ Word List B (commonwords.txt) from the Lancs University website [Ref: W12] conta
  
 When you open Word List B as File A in the List Analyser you will note that the unique word count is 17395 and it will show a message warning that it contains a duplicated word.   
 
-![](https://github.com/electronart/WordListAnalyzer/blob/master/images/commonwords_duplicate_warn.jpg)
-![](https://github.com/electronart/WordListAnalyzer/blob/master/images/commonwords_duplicate_ban.jpg)
+![](https://github.com/electronart/WordListAnalyser/blob/master/images/commonwords_duplicate_warn.jpg)
+![](https://github.com/electronart/WordListAnalyser/blob/master/images/commonwords_duplicate_ban.jpg)
  
 If you click on the Yes button it will list the word ban[2].  
 
