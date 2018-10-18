@@ -32,7 +32,7 @@ List Analyser displays the following six metrics as described by Frakes & Fox [[
 
 ## Stemmer Similarity 
 
-[[Inverse mean MHD|Stemmer Similarity Metrics]]  
+[[Inverse mean MHD|Stemmer Similarity Metric (SSM)]]  
 
 [[SSM*|Stemmer Similarity Metric (SSM)]]  
 
@@ -49,4 +49,4 @@ List Analyser displays the following six metrics as described by Frakes & Fox [[
 
 [[Levenshtein Distance|Levenshtein Distance]]  
 
-[[Relative MHD|Stemmer Similarity Metrics]]
+[[Relative MHD|Stemmer Similarity Metric (SSM)]]
