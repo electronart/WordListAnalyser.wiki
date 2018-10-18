@@ -28,7 +28,7 @@ List Analyser displays the following six metrics as described by Frakes & Fox [[
 
 4 - [[Mean Characters Removed|Mean Characters Removed]]
 
-5 & 6 The [[Median and mean modified Hamming distance between words and their stems|Median and mean Modified Hamming Distance (MHD)]] 
+5 & 6 The [[Median and mean modified Hamming distance between words and their stems|Median-&-Mean-Modified-Hamming-distance]] 
 
 ## Stemmer Similarity 
 
