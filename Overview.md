@@ -34,7 +34,7 @@ List Analyser displays the following six metrics as described by Frakes & Fox [[
 
 [[Inverse mean MHD|Stemmer Similarity Metrics]]  
 
-[[SSM*|Stemmer Similarity Metrics]]  
+[[SSM*|Stemmer Similarity Metric (SSM)]]  
 
 ## Stemming Error Counts
 [[Under-Stemming Index|Error Counting]]  
