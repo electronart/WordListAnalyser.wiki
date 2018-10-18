@@ -45,7 +45,7 @@ List Analyser displays the following six metrics as described by Frakes & Fox [[
  
 
 ## List View Columns
-[[MHD|Median-&-Mean-Modified-Hamming-distance]]  
+[[MHD|<https://github.com/electronart/WordListAnalyser/wiki/Median-&-Mean-Modified-Hamming-distance>]]  
 
 [[Levenshtein Distance|Levenshtein Distance]]  
 
