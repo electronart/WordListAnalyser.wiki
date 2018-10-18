@@ -14,7 +14,7 @@ List Analyser displays descriptive statistics of stemmer strength and similarity
 
 [[Mean Word Length|Word Counts and Word Lengths]]  
 
-[[Stemmer Strength|Stemmer Strength Overview]]
+[[Stemmer Strength|Stemmer-Strength---Overview]]
 
 [[ERRT - Error Rate Relative to Truncation|ERRT]]
 
