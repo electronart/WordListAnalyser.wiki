@@ -36,7 +36,7 @@ SS2_stem3.txt<br />
 </td>
 <td style="border-width : 0px;">Mean Modified Hamming distance (Mean MHD)<br />
 </td>
-<td style="border-width : 0px;">The Mean Modified Hamming distance (Mean MHD) between the original words and the stem is (1+2+4)/3 = 2.33 characters, and the median is 2. See Median and Mean Modified Hamming Distance<br />
+<td style="border-width : 0px;">The Mean Modified Hamming distance (Mean MHD) between the original words and the stem is (1+2+4)/3 = 2.33 characters, giving an inverse MHD of 0.429 and the median is 2. See Median and Mean Modified Hamming Distance<br />
 </td>
 </tr>
 <tr valign="top">
