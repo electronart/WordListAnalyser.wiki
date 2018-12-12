@@ -91,7 +91,7 @@ Table 1 below shows results for 'tight grouping' shown in [[Chris Paice Ref: W8|
 
 *SW = OI/UI Note that the results for SW shown in Ref: W8 differ from those calculated by dividing by hand the OI value by the UI value shown in the table, this is because of rounding errors. For example using the Calculator in Windows 7 gives SW for trunc4  = 0.0131290322580645 (0.013129) compared with 0.013127 shown in the table above. The List Analyser also calculates SW internally to a high precision but presents results of OI rounded to 8 decimal places and UI rounded to 6 decimal places.
 
-The Word List A (sorted.txt) from the Lancs University website [Ref: W12] contains 9722 words. This was input to Stemming tester 1.4 and used also as the File A to the List Analyser. The stemmed file(s) from Stemming Tester 1.4 were used one at a time as File B input to the List Analyser. The results are shown in Table 2. The dtSearch (default) stemmer is the 27 rule English stemmer supplied with dtSearch Desktop/Network as standard.
+The Word List A (sorted.txt) from the Lancs University website [Ref: W12] contains 9722 words. This was input to Stemming tester 1.4 and used also as the File A to the List Analyser 1.0.4908. The stemmed file(s) from Stemming Tester 1.4 were used one at a time as File B input to the List Analyser. The results are shown in Table 2. The dtSearch (default) stemmer is the 27 rule English stemmer supplied with dtSearch Desktop/Network as standard.
 
 #### Table 2
  <table>
