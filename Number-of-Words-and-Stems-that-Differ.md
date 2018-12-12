@@ -5,4 +5,4 @@ If the Levenshtein Distance setting is 0 to 0, the words listed will be where th
 
 **Caution**  
 
-The setting will affect the metric displayed for List A and B Mean Word Length, and Mean Characters Removed. It should normally be set for 0 to 32 for these measurements.
+The setting will affect the metric displayed for List A and B Mean Word Length, and Mean Characters Removed. It should normally be set for 0 to 32 for these measurements. If the length of any input word is greater than 32 it will be listed provided that the Levenschtein distance between the word in List A and the word at the same position in List B is not greater than 32.
