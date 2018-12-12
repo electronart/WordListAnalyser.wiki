@@ -5,7 +5,8 @@
  
 For example, suppose W = {brittle, engineered, fairies} and that stemming algorithm A1 produces the stems {brit, engineer, fairy} from W, and stemming algorithm A2 produces {britt, engineered, fairi} from W. Then M(A1,A2,W) is computed by dividing the wordlist size (3) by the sum of the Modified Hamming Distances between the stems produced by each stemmer for each word (for example, the Modified Hamming Distance between brit and britt is 1). The result is 3/(1+2+1) = 0.75 as our measure of the similarity of algorithms A1 and A2." Frakes and Fox [[Ref: W1|References]]
 
-**Verification** 
+**Verification**  
+
 Test files SSM1 and SSM2 are based on the above and using SSM1 as File A and SSM2 as File B will give an Inverse Mean MHD of 0.75
  
 ## Improved SSM (SSM*)
@@ -75,7 +76,8 @@ N = Number of words in the sample
 MHD = Modified Hamming Distance
 MD = Maximum Distance
 
-**Verification**
+**Verification**  
+
 For the test files SSM3 as File A and SSM4 as File B the value of SSM* will therefore be:
  
 100 * ((0.25 + 0.0345 + 0)/3 ) - 1) = 90.517%
