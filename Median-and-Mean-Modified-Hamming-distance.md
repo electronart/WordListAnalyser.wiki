@@ -9,5 +9,6 @@ Source: Lancaster University Website: <http://www.comp.lancs.ac.uk/computing/res
 
 **Verification:** 
 
-Use test file SS2.txt for file A and SS2_stem3.txt for File B. These are base on the example from Frakes & Fox above. List Analyser displays the Inverse Mean MHD, so from the example above, the result should be 1/2.33 = 0.429, the MHD values of 1,2,4 can also be seen in the MHD column of the list viewer.
+Use test file SS2.txt for file A and SS2_stem3.txt for File B. These are base on the example (1 above) from Frakes & Fox.  
+List Analyser displays the Inverse Mean MHD, so from the example above, the result should be 1/2.33 = 0.429, the MHD values of 1,2,4 can also be seen in the MHD column of the list viewer.
  
