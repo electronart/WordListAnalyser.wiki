@@ -8,3 +8,10 @@ S = Number of unique stems after Stemming
  
 MWC = N/S
  
+**Verification**  
+Mean Conflation Class size = 9/1 = 9  
+Compression Factor = (9 - 1)/9 = 0.889 rounded to 3 decimal places.  
+Mean Characters Removed (0 + 1 + 3 + 2 + 3 + 4 + 3 + 5 + 7) /9 = 3.111 MHD = HD(1,P) + (Q-P) where HD(1,P) is the Hamming Distance for the first P characters of both strings.   
+Mean MHD = the average MHD value for every word in the original sample = 3.111  
+
+
