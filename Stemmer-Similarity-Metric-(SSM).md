@@ -7,7 +7,7 @@ For example, suppose W = {brittle, engineered, fairies} and that stemming algori
 
 **Verification**  
 
-Test files SSM1 and SSM2 are based on the above and using SSM1 as File A and SSM2 as File B will give an Inverse Mean MHD of 0.75
+Test files SSM1A and SSM2 are based on the above and using SSM1A as File A and SSM2 as File B will give an Inverse Mean MHD of 0.75 and will list MHD as 1,2,1.
  
 ## Improved SSM (SSM*)
  
@@ -82,7 +82,7 @@ For the test files SSM3 as File A and SSM4 as File B the value of SSM* will ther
  
 100 * ((0.25 + 0.0345 + 0)/3 ) - 1) = 90.517%
 
-The Inverse Mean MHD will be 3/(1+1+0) = 1.5
+The Inverse Mean MHD will be 3/(1+1+0) = 1.500
  
  *Original Source was: http://www.comp.lancs.ac.uk/computing/research/stemming/Links/similarity.htm however as at 5 July 2018 this link is broken.
 
