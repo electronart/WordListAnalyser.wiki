@@ -45,7 +45,7 @@ SSM2.txt<br />
 </td>
 <td style="border-width : 0px;">Inverse mean MHD<br />
 </td>
-<td style="border-width : 0px;">Use SSM1.txt for File A and SSM2.txt for File B,  the result should be 0.75; see String Similarity Metric<br />
+<td style="border-width : 0px;">Use SSM1A.txt for File A and SSM2.txt for File B,  the result should be 0.75; see String Similarity Metric<br />
 </td>
 </tr>
 <tr valign="top">
