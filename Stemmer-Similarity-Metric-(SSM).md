@@ -31,7 +31,7 @@ Using test files SSM3 as File A and SSM4 as File B will give:
 </td>
 <td style="border-width : 0px;">MHD<br />
 </td>
-<td style="border-width : 0px;">Rel MHD<br />
+<td style="border-width : 0px;">Relative MHD<br />
 </td>
 </tr>
 <tr valign="top">
