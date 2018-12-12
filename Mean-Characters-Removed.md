@@ -4,4 +4,4 @@
 **Verification:**
 The test files SS1 and SS1_trunc8 are based on the above example, Use SS1.txt for File A and SS1_trunc8.txt for File B, the result should be 1.5.
  
-The [[median and mean Modified Hamming Distance (MHD)|median and mean Modified Hamming Distance (MHD)]] metric overcomes the weakness of the above simple method.
+The [[median and mean Modified Hamming Distance (MHD)|Median-&-Mean-Modified-Hamming-distance]] metric overcomes the weakness of the above simple method.
