@@ -169,9 +169,9 @@ The Word List A (sorted.txt) from the Lancs University website [Ref: W12] contai
 
 Word List A contains 33 words ending in 's and one ending in 't, it also contain two French words containing an apostrophe - d'etie and d'info, the Lovins stemmer removes 's by default, whereas other stemmers normally leave such normalisation to other parts of the information retrieval system. 
  
-The List Analyser will treat  Zipf and Zipf' as two separate words because of the trailing apostrophe. To avoid introduction of errors in the comparisons between stemmers and also because the truncators built in to Stemming Tester 1.4 do not remove the trailing apostrophe; Word List A was cleaned using the Word List Cleaner in Stemming Tester 1.4 with the options to remove a final 's or ' and also to remove the duplicates that would appear as a result of this. 
+The List Analyser will treat  Zipf and Zipf' as two separate words because of the trailing apostrophe. To avoid introduction of errors in the comparisons between stemmers and also because the truncators built in to Stemming Tester 1.4 do not remove the trailing apostrophe; Word List A was cleaned using the Word List Cleaner in Stemming Tester 1.4 with the options to remove a final 's or ' and also to remove the duplicates that would appear as a result of this. The resulting test file is sortedtest_cleaned_FD.txt.
  
-Table 3 shows the results using sortedtest_cleaned_FD.txt (total word 9583) as input to the Stemming Tester, and then applying the same word listed as stemmed/truncated files to the List Analyser.
+Table 3 shows the results using sortedtest_cleaned_FD.txt (total word 9583) as input to the Stemming Tester 1.4, and then applying the same word lists as stemmed/truncated files to the List Analyser 1.0.4098.
  
 ### Table 3
 <table>
