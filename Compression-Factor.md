@@ -10,3 +10,11 @@ ICF = (N - S)/N
 
 >*This does not apply to all text retrieval systems, for example dtSearch does not stem words prior to indexing, therefor there is no reduction in index size due to compression of the index due to stemming. This enables the dtSearch Desktop product to display the words in the index to assist rapid searching; furthermore it enables indexes to be language independant, it is possible to change the language of the stemming rules when searching an index to optimize searching an index that contains text in multiple languages. 
 
+
+**Verification**
+
+Use alpha2.txt for File A and alpha2_trunc1.txt for file B for the strongest possible results; alpha2.txt contains 52 words, two of each starting with a different letter of the alphabet, thus compression factor using alpha2_trunc1.txt will be (52-26)/52 = 1/2 = 50% and the Mean Conflation Class Size will be 52/26 = 2.   
+
+Use alpha2.txt for File A and File B for the weakest possible results. The results will be Mean Conflation Class Size = 1; Compression Factor, number of words and stems that differ, mean characters removed, and mean and median modified Hamming distance between word and stem will all be 0.
+
+
