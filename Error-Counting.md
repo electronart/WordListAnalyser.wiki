@@ -148,7 +148,7 @@ UI  can be calculated by plotting the results in a table thus:
 The total possible matches (total of all 0 and 1 results) is 22
 The total with result 1 is 10
  
-Hence UI = 1 - (10/22) = 0.545
+Hence UI = 1 - (10/22) = 0.545455 rounded to 6 decimal places
  
  
 OI  can be calculated by plotting the results in a table thus:
