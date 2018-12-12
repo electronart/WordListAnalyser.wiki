@@ -3,6 +3,6 @@
  
 If the Levenshtein Distance setting is 0 to 0, the words listed will be where the words in List A and List B are identical, conversely with a setting of 1 to 32 it will list all words that differ in List A and List B.  (Intended for words lists containing words up to 32 letters in length. The default maximum word length in dtSearch Desktop is 32).
 
-**Caution **   
+**Caution**  
 
 The setting will affect the metric displayed for List A and B Mean Word Length, and Mean Characters Removed. It should normally be set for 0 to 32 for these measurements.
