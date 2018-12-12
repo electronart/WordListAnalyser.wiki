@@ -19,9 +19,9 @@ A new metric was therefore developed which, though still based on the Hamming di
 
 RD(X,Y) = MHD (X,Y)/MD (X,Y)
  
-RD is labelled Rel MHD in List Analyser.
+RD is labelled **Relative MHD** in List Analyser.
  
-Using test files SSM3 and SSM4 will give:
+Using test files SSM3 as File A and SSM4 as File B will give:
 
 <table width="100%" border="1" cellpadding="2" cellspacing="2" style="background-color: #ffffff;">
 <tr valign="top">
@@ -66,7 +66,7 @@ Using test files SSM3 and SSM4 will give:
 </tr>
 </table>
 
-Therefore, by calculating the sum of the relative distances (Rel MHD) for all pairs of stems, then dividing this by the number of words, an average distance metric is obtained. This was then further developed by subtracting the value from one, then multiplying it by 100 to give a percentage, so that 0% represents no similarity and 100% total similarity. Thus, the new stemmer similarity metric is given by the formula:
+Therefore, by calculating the sum of the relative distances (Relative MHD) for all pairs of stems, then dividing this by the number of words, an average distance metric is obtained. This was then further developed by subtracting the value from one, then multiplying it by 100 to give a percentage, so that 0% represents no similarity and 100% total similarity. Thus, the new stemmer similarity metric is given by the formula:
  
 SSM(U,V) = 100 (( Σw(MHD(Uw,Vw)/MD(Uw,Vw))/N ) -1 ).
 
