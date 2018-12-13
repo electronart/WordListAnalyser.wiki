@@ -59,6 +59,11 @@ Table 3 shows the results using Word List B and List Analyser 1.1, with the File
 
 #### Table 3
 <table>
+  <tr>   
+    <th></th>
+    <th>Weak Ignored</th>
+    <th>Weak = Strong</th>
+   </tr>
   <tr>
     <td>Porter</td>
     <td>61.66</td>
@@ -70,6 +75,11 @@ Table 4 shows the results using Word List B and List Analyser 1.1 for the Porter
 
 #### Table 4
 <table>
+  <tr>   
+    <th></th>
+    <th>Weak Ignored</th>
+    <th>Weak = Strong</th>
+   </tr>
     <td>Porter</td>
     <td>61.61</td>
     <td>54.99</td>
