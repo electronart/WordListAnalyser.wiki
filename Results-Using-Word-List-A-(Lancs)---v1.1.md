@@ -54,8 +54,8 @@ The Table below shows the results for Word List B reported in Hooper's paper
 
 </table>
 
-Results using Word List B and List Analyser 1.1, with the File> Preferences set to Lancs bug.
-(See _)
+Table 3 shows the results using Word List B and List Analyser 1.1, with the File> Preferences set to Lancs bug.
+(See _) The results for the Porter stemmer are identical to those obtained by Hooper and because the ERRT is the final calculated value, we believe that the other values must be correct and that this verifies the List Analyser 1.1 which is in C# matches the results from the Lancaster University Java program.
 
 #### Table 3
 <table>
@@ -66,7 +66,7 @@ Results using Word List B and List Analyser 1.1, with the File> Preferences set 
    </tr>
 </table>
 
-Results using Word List B and List Analyser 1.1 for the Porter stemmer with the File> Preferences set to Normal.
+Table 4 shows the results using Word List B and List Analyser 1.1 for the Porter stemmer with the File> Preferences set to Normal. We believe that these absolute values, although different from the Hooper results are the correct results that should be obtained.
 
 #### Table 4
 <table>
