@@ -38,8 +38,8 @@ The Table below shows the results for Word List B reported in Hooper's paper
    </tr>
   <tr>
     <td>Lovins</td>
-    <td>95.64</td>
-    <td>90.23</td>
+    <td>61.66</td>
+    <td>55.08</td>
   </tr>
   <tr>
     <td>Porter</td>
@@ -61,8 +61,8 @@ Results using Word List B and List Analyser 1.1, with the File> Preferences set 
 <table>
   <tr>
     <td>Porter</td>
-    <td>83.59</td>
-    <td>67.33</td>
+    <td>61.66</td>
+    <td>55.08</td>
    </tr>
 </table>
 
