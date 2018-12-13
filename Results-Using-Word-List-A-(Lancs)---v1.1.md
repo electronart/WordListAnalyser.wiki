@@ -38,18 +38,18 @@ The Table below shows the results for Word List B reported in Hooper's paper
    </tr>
   <tr>
     <td>Lovins</td>
-    <td>61.66</td>
-    <td>55.08</td>
+    <td>91.79</td>
+    <td>91.47</td>
   </tr>
   <tr>
     <td>Porter</td>
-    <td>83.59</td>
-    <td>67.33</td>
+    <td>61.66</td>
+    <td>55.08</td>
    </tr>
   <tr>
     <td>Paice</td>
-    <td>71.27</td>
-    <td>54.26</td>
+    <td>87.97</td>
+    <td>83.13</td>
    </tr>
 
 </table>
@@ -71,8 +71,8 @@ Results using Word List B and List Analyser 1.1 for the Porter stemmer with the 
 #### Table 4
 <table>
     <td>Porter</td>
-    <td>83.59</td>
-    <td>67.33</td>
+    <td>61.61</td>
+    <td>54.99</td>
    </tr>
   <tr>
 </table>
