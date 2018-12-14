@@ -67,7 +67,7 @@ See [[Errors in Lancaster University Stemming Evaluation Tool]]
    </tr>
   <tr>
     <td>Porter</td>
-    <td>61.66</td>
+    <td>61.61</td>
     <td>59.81</td>
    </tr>
 </table>
