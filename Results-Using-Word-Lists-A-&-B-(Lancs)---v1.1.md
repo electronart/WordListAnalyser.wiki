@@ -54,7 +54,7 @@ The Table below shows the results for Word List B reported in Hooper's paper
 
 </table>
 
-Table 3 shows the results using Word List B (commonwords.txt)for File A and commonwords_Porter.txt for File B using List Analyser 1.1.6916, with the File> Preferences set to Hooper.  
+Table 3 shows the results using Word List B (commonwords.txt)for File A and commonwords_Porter.txt for File B using List Analyser 1.1.6916, with the File> Preferences set to Normal.  
 
 See [[Errors in Lancaster University Stemming Evaluation Tool]]  
  
@@ -72,7 +72,7 @@ See [[Errors in Lancaster University Stemming Evaluation Tool]]
    </tr>
 </table>
 
-Table 4 shows the results using Word List B and List Analyser 1.1 for the Porter stemmer with the File> Preferences set to Normal. We believe that these absolute values, although different from the Hooper results are the correct results that should be obtained.
+Table 4 shows the results using Word List B and List Analyser 1.1 for the Porter stemmer with the File> Preferences set to Hooper.   
 
 #### Table 4
 <table>
