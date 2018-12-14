@@ -67,7 +67,7 @@ Table 3 shows the results using Word List B (commonwords.txt)for File A and comm
   <tr>
     <td>Porter</td>
     <td>61.66</td>
-    <td>55.08</td>
+    <td>59.81</td>
    </tr>
 </table>
 
