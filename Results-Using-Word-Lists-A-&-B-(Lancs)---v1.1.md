@@ -55,8 +55,7 @@ The Table below shows the results for Word List B reported in Hooper's paper
 </table>
 
 Table 3 shows the results using Word List B (commonwords.txt)for File A and commonwords_Porter.txt for File B using List Analyser 1.1.6916, with the File> Preferences set to Hooper.
-(See _) The results for the Porter stemmer are identical to those obtained by Hooper and because the ERRT is the final calculated value, we believe that the other values must be correct and that this verifies the List Analyser 1.1 which is in C# matches the results from the Lancaster University Java program.
-
+(See _) 
 #### Table 3
 <table>
   <tr>   
