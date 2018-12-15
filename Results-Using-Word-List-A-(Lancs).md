@@ -125,7 +125,7 @@ The Word List A (sorted.txt) from the Lancs University website [Ref: W12] contai
   </tr>
   <tr>
     <td>trunc7</td>
-    <td>.539128</td>
+    <td>0.539128</td>
     <td>0.00002733</td>
     <td>0.000051</td>
     <td>-</td>
