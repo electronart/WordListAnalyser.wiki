@@ -12,7 +12,7 @@
   <tr>
     <td>W2</td>
     <td>M. D. McIlroy. 1982. Development of a Spelling List. AT&T Bell Laboratories</td>
-    <td>http://unix-spell.googlecode.com/svn/trunk/McIlroy_spell_1982.pdf</td>
+    <td>[[http://unix-spell.googlecode.com/svn/trunk/McIlroy_spell_1982.pdf]]</td>
   </tr>
   <tr>
     <td>W3</td>
