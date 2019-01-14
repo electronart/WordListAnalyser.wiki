@@ -7,7 +7,7 @@
   <tr>
     <td>W1</td>
     <td>Frakes & Fox. 2003. Strength and Similarity of Affix Removal Stemming Algorithms(http://www.sigir.org/forum/S2003/StemSim.pdf)</td>
-    <td>[I'm an inline-style link with title](https://www.google.com "Google's Homepage")</td>
+    <td>http://www.sigir.org/forum/S2003/StemSim.pdf</td>
   </tr>
   <tr>
     <td>W2</td>
