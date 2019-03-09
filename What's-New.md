@@ -5,3 +5,6 @@ What's New
 
 
 See [[Release Notes|Release Notes]] for build information on the actual software
+
+
+From March 2019 the Releases also include Stemming Tester executable. https://github.com/electronart/WordListAnalyser/releases
