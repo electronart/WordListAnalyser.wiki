@@ -44,7 +44,7 @@ Yamout F. Further Enhancement to the Porter's Stemming Algorithm. C E American U
   <tr>
     <td>W8</td>
     <td>Chris Paice. 'Method for Evaluation of Stemming Algorithms Based on Error Counting'</td>
-    <td>http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.89.9560%26rep%3Drep1%26type%3Dpdf</td>
+    <td>http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.89.9560&rep=rep1&type=pdf</td>
   </tr>
   <tr>
     <td>W9</td>
