@@ -4,4 +4,4 @@ This wiki is in the process of being updated to include content applicable to th
 
 If you would like to contribute to this project in any way please go to the main project page https://github.com/electronart/WordListAnalyser and read the License, Notice and Read Me, thank you!
 
-[Whats New]
+[Whats News](Whats New)
