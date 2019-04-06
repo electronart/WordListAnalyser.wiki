@@ -7,4 +7,4 @@ See [[Release Notes|Release Notes]] for build information on the actual software
 
 March 2019: the Releases now also include Stemming Tester executable. https://github.com/electronart/WordListAnalyser/releases
 
-6 April 2019: added information on Stemming Testing 1.4 output files in Comparing Two Stemmers page in Wiki.
+6 April 2019: added information on Stemming Testing 1.4 output files in [[Comparing two or more Stemmers]] page in Wiki.
