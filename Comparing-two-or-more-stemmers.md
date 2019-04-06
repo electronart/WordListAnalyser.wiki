@@ -3,6 +3,6 @@ A direct method to compare the similarity of two stemmers is to use a common wor
  
 ![](https://github.com/electronart/WordListAnalyser/blob/master/images/4980_sym_porter_dt.jpg)
  
-The input to File A is the output.txt file from the Porter website http://tartarus.org/~martin/PorterStemmer/  File B is the output from Stemming Tester 1.4, using voc.txt file from the Porter website as the input word list and the default English stemming.dat file from dtSearch Desktop. To obtain an output file from Stemming Tester it must be run with the command line -list.
+The input to File A is the output.txt file from the Porter website http://tartarus.org/~martin/PorterStemmer/  File B is the output from Stemming Tester 1.4, using voc.txt file from the Porter website as the input word list and the default English stemming.dat file from dtSearch Desktop. (The output files from Stemming Tester 1.4 are saved in the same folder as the input file, the are named inutfilename_Porter.txt if the built-in Porter(1980) stemmer is used, or inputfilename_Stemmer.txt if the default dtSearch Stemming.dat rule file is used.)
  
 The results of interest are the Similarity group metrics and the Mean Word Length and Unique Words count from each stemmer. See [[Stemmer Similarity Metric (SSM)|Stemmer Similarity Metric (SSM)]]
